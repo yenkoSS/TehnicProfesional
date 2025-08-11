@@ -1,0 +1,23 @@
+.section-quick-schedule {
+  padding: 4rem 3rem;
+  box-shadow: 2px 2px 15px #0000007a;
+}
+
+@media screen and (min-width: 992px) {
+  .section-quick-schedule {
+    padding: 4rem 10rem;
+  }
+}
+
+.card-quick-schedule {
+  width: 100%;
+  display: flex;
+  gap: 2rem;
+}
+
+.icon-schedule {
+  padding: 5px;
+  width: 60px;
+  height: auto;
+  border-radius: 3px;
+}

@@ -1,0 +1,16 @@
+.section-about {
+  position: relative;
+}
+
+.icon-section-bg-about {
+  position: absolute;
+  right: 10rem;
+  bottom: 10rem;
+  width: 40rem;
+}
+
+.img-about {
+  width: 95%;
+  height: auto;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.137);
+}

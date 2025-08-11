@@ -1,0 +1,29 @@
+.section-reviews {
+  position: relative;
+}
+
+.icon-section-bg-reviews-right {
+  position: absolute;
+  right: 10rem;
+  bottom: 10rem;
+  width: 40rem;
+}
+
+.icon-section-bg-reviews-left {
+  position: absolute;
+  left: 18rem;
+  bottom: 35rem;
+  width: 25rem;
+}
+
+.card-reviews {
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.178);
+  padding: 2rem;
+  border-radius: 3px;
+  min-height: 18rem;
+}
+
+.icon-google {
+  width: 30px;
+  height: auto;
+}

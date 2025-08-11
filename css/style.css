@@ -1,0 +1,230 @@
+/* Variables */
+
+:root {
+  --color-dark-grey: #333333;
+  --color-light-grey: #616161;
+  --color-ultra-light-grey: rgb(138, 138, 138);
+  --color-primary: #0051bb;
+  --color-primary-light: #1a6bd6;
+  --color-secondary: #ffc300;
+  --color-secondary-light: #ffd445;
+  --font-heading-primary: "Montserrat";
+  --font-heading-secondary: "Montserrat";
+  --font-buttons: "Raleway";
+  --font-body: "Open Sans";
+}
+
+/* Text Colors */
+.text-white {
+  color: white !important;
+}
+
+.text-dark {
+  color: var(--color-dark-grey);
+}
+
+.text-dark-light {
+  color: var(--color-light-grey);
+}
+
+.text-dark-ultra-light {
+  color: var(--color-ultra-light-grey);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-primary-light {
+  color: var(--color-primary-light);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-secondary-light {
+  color: var(--color-secondary-light);
+}
+
+/* Background colors */
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-primary-light {
+  background-color: var(--color-primary-light);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-secondary-light {
+  background-color: var(--color-secondary-light);
+}
+
+.bg-white {
+  background-color: white;
+}
+
+.bg-dark {
+  background-color: var(--color-dark-grey);
+}
+
+.bg-dark-light {
+  background-color: var(--color-light-grey);
+}
+
+.bg-dark-ultra-light {
+  background-color: var(--color-ultra-light-grey);
+}
+
+.bg-section {
+  background-color: #f1f7ff;
+}
+
+/* ----- Global CSS ----- */
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 55%;
+  font-family: var(--font-body), sans-serif;
+  overflow-x: hidden;
+}
+
+@media screen and (min-width: 992px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
+
+section {
+  padding: 5rem 0;
+  scroll-margin-top: 8rem;
+}
+
+.section-scroll-margin-top {
+  scroll-margin-top: 12rem;
+}
+
+@media screen and (min-width: 992px) {
+  section {
+    padding: 10rem 0;
+  }
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+.background-blue-straight {
+  width: 100%;
+  padding: 2rem 0rem;
+  background-image: linear-gradient(to bottom, var(--color-primary), var(--color-primary-light));
+  z-index: -1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 2px 2px 15px #0000007a;
+}
+
+.container {
+  padding-right: 15px;
+  padding-left: 15px;
+}
+
+.img-fluid {
+  width: 100%;
+  height: auto;
+  border-radius: 3px;
+}
+
+.row-gap {
+  row-gap: 5rem;
+}
+
+.icon-section {
+  width: 5rem;
+  height: auto;
+}
+
+.icon-section-bg {
+  width: 55rem;
+  height: auto;
+  display: none;
+}
+
+@media screen and (min-width: 1400px) {
+  .icon-section-bg {
+    display: block;
+  }
+}
+
+.icon-up {
+  position: fixed;
+  right: 3rem;
+  bottom: 2rem;
+  width: 3rem;
+  height: auto;
+  animation: levitate 1.5s ease-in-out infinite;
+  filter: drop-shadow(2px 2px 10px rgba(0, 0, 0, 0.137));
+  cursor: pointer;
+}
+
+.icon-whatsapp {
+  position: fixed;
+  right: 2rem;
+  bottom: 9rem;
+  width: 5rem;
+  height: auto;
+  animation: pulseShadow 2s infinite ease-in-out;
+  cursor: pointer;
+}
+
+@keyframes pulseShadow {
+  0%,
+  100% {
+    filter: drop-shadow(2px 2px 5px rgba(0, 102, 255, 0.164));
+  }
+  50% {
+    filter: drop-shadow(2px 2px 20px rgba(0, 102, 255, 0.514));
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .icon-up {
+    right: 4rem;
+    bottom: 2rem;
+    width: 3rem;
+  }
+
+  .icon-whatsapp {
+    right: 2.3rem;
+    bottom: 10rem;
+    width: 6rem;
+  }
+}
+
+@keyframes levitate {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+/* ----- GLOBAL CSS END ----- */

@@ -1,0 +1,374 @@
+/* ----- TYPOGRAPHY ----- */
+
+/* >>> H1 <<< */
+
+h1 {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 4rem;
+  text-transform: uppercase;
+
+  animation: showH1 1000ms;
+}
+
+h1 span {
+  font-weight: 700;
+  font-size: 6rem;
+}
+
+h1 .h1-span1 {
+  font-size: 2.4rem;
+  display: block;
+}
+
+@keyframes showH1 {
+  from {
+    transform: translateY(500px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+/* >>> H1 END <<< */
+
+/* >>> H2 <<< */
+
+h2 {
+  font-family: var(--font-heading-primary), sans-serif;
+  text-transform: uppercase;
+  font-size: 2.6rem;
+}
+
+h2 span {
+  display: block;
+  font-size: 14px;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 3px;
+  background-color: var(--color-secondary);
+  margin-left: 50%;
+  transform: translateX(-50%);
+  margin-top: 3px;
+}
+
+@media screen and (min-width: 992px) {
+  h1 {
+    font-size: 5rem;
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+}
+
+/* >>> H2 END <<< */
+
+/* >>> H3 <<< */
+
+h3 {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+h3 span {
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--font-heading-primary), sans-serif;
+}
+
+.h3-block {
+  display: block;
+  text-align: center;
+}
+
+.text-question-faq {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: -1px;
+  line-height: 27px;
+}
+
+.title-schedule {
+  font-size: 2rem;
+  letter-spacing: normal;
+}
+
+.title-schedule-p {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: normal;
+}
+
+.text-question-faq-important {
+  color: white;
+}
+
+.after-border::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 5px;
+  background-color: var(--color-secondary);
+  margin-left: 0;
+  transform: translateX(0);
+}
+/* >>> H3 END<<< */
+
+/* >>> P <<< */
+
+p {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 27px;
+}
+
+.text-contact-quickbar {
+  font-size: 13px;
+  font-family: var(--font-heading-primary), sans-serif;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.text-contact-quickbar::before {
+  display: block;
+  content: "";
+  width: 10px;
+  height: 10px;
+  min-width: 10px;
+  background-color: var(--color-primary-light);
+  border-radius: 50%;
+}
+
+.text-hero-welcome {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: -2px;
+  animation: showTextHeroWelcome 600ms;
+}
+
+@keyframes showTextHeroWelcome {
+  from {
+    transform: translateX(500px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.text-hero {
+  font-size: 18px;
+  animation: showTextHero 400ms;
+}
+
+@keyframes showTextHero {
+  from {
+    transform: translateX(-500px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.text-hero-price {
+  font-size: 4rem;
+  text-transform: uppercase;
+  font-family: var(--font-heading-primary);
+  font-weight: 700;
+  animation: showHeroPrice 500ms;
+}
+
+@keyframes showHeroPrice {
+  from {
+    transform: translateY(-400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.text-itp-code span {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.text-title-section {
+  font-size: 16px;
+  font-weight: 300;
+}
+
+@media screen and (min-width: 992px) {
+  .text-title-section {
+    font-size: 20px;
+  }
+}
+
+.title-whyus {
+  font-weight: 700;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.details-whyus {
+  font-size: 15px;
+  line-height: normal;
+}
+
+.text-counter {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 45px;
+  letter-spacing: -1px;
+  text-align: center;
+}
+
+.text-counter span {
+  font-size: 22px;
+  font-weight: 600;
+  display: block;
+}
+
+.text-service-price {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 5rem;
+  margin-left: 50px;
+  line-height: normal;
+}
+
+.title-service {
+  font-family: var(--font-heading-primary);
+  font-weight: 700;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.text-service-documents {
+  text-transform: none;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.text-service-documents span {
+  font-weight: 800;
+}
+
+.text-service-documents::before {
+  content: "";
+  display: inline-block;
+  margin-right: 10px;
+  margin-top: auto;
+  margin-bottom: auto;
+  background-color: var(--color-primary);
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  border-radius: 50%;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.212);
+  border: 3px solid var(--color-secondary);
+}
+
+.details-schedule-quick {
+  font-family: var(--font-body), sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.text-review {
+  font-style: italic;
+}
+
+.text-user {
+  font-weight: 700;
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 18px;
+}
+
+.text-answer-faq {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 10px;
+  display: none;
+  text-transform: none;
+  animation: showTextAnswer 200ms;
+}
+
+@keyframes showTextAnswer {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.details-schedule {
+  font-family: var(--font-body), sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer-title {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+blockquote {
+  font-size: 14px;
+  text-align: center;
+}
+
+.price-services {
+  font-family: var(--font-heading-primary), sans-serif;
+  font-size: 2.7rem;
+  font-weight: 600;
+  line-height: normal;
+  padding: 3px 8px;
+  border-radius: 3px;
+  position: absolute;
+  top: 35px;
+  left: -8px;
+}
+
+.price-services span {
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+/* >>> P END <<< */
+
+/* ----- TYPOGRAPHY END----- */

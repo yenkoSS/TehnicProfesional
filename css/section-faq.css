@@ -1,0 +1,26 @@
+.section-faq {
+  position: relative;
+}
+
+.card-faq {
+  padding: 1rem 2rem;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 100ms ease-in;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.062);
+  user-select: none;
+}
+
+.icon-section-bg-faq-left {
+  position: absolute;
+  left: 10rem;
+  bottom: 10rem;
+  width: 40rem;
+}
+
+.icon-section-bg-faq-right {
+  position: absolute;
+  right: 10rem;
+  bottom: 50rem;
+  width: 30rem;
+}
